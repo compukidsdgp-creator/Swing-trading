@@ -1,5 +1,5 @@
 ==================================================================
-SwingScope pipeline — 2026-11-30 00:36
+SwingScope pipeline — 2026-12-01 08:37
 ==================================================================
 
 [1/10] Universe
@@ -7,78 +7,77 @@ SwingScope pipeline — 2026-11-30 00:36
 
 [2/10] Price data
   fetch period: 2y
-  fetched 494 of 495 candidates
+  fetched 495 of 495 candidates
   universe: 400 tickers — top 400 by 20-day traded value
   400 of 400 tickers returned usable history
   schema: 400 frames validated, no critical violations
   health: 4/4 checks passed
-  provenance: code 26ff3b018f22e55c · data 262dc5ceaadc6de5 · git 6dd89b2
+  provenance: code 26ff3b018f22e55c · data 993ac39b70749131 · git 30d829e
 
 [3/10] Regime
-  RISK_ON — Nifty +6.7% vs 200DMA, breadth 65%
+  RISK_ON — Nifty +7.9% vs 200DMA, breadth 70%
   Tiers permitted: large, mid, small
-  breadth strong: 65% above 50DMA · 58% above 200DMA · A/D 0.97 · 17H/2L
+  breadth strong: 70% above 50DMA · 60% above 200DMA · A/D 1.19 · 34H/0L
   macro: vol=normal rate=neutral favourable=True (confidence high)
 
 [4/10] Screener
   model: 12-1 momentum (20y: IC +0.031, Newey-West t = 2.74, 201 windows)
-  ranked 100 stocks by cross-sectional momentum
-  selectivity: 10 of 100 = top 10.0%
+  ranked 113 stocks by cross-sectional momentum
+  selectivity: 10 of 113 = top 8.8%
   small caps excluded — 0.96% round-trip cost (0.26% charges + 0.70% slippage)
 
 [5/10] Bucket
   sector data for 40 of 40 candidates
-  bucket: 10 of 10 target — mix {'large': 6, 'mid': 4}
+  bucket: 10 of 10 target — mix {'large': 7, 'mid': 3}
   · Only 0 of 3 small-cap slots filled — not enough qualifying candidates.
-  · Sector cap reached: Consumer Cyclical, Basic Materials, Healthcare (max 2 each).
+  · Sector cap reached: Basic Materials, Consumer Cyclical, Healthcare (max 2 each).
 
   exit-liquidity check (F&O list: 224 symbols, NSE live)
-    excluded 2 of 10 on exit risk:
-      AETHER: STOP UNREACHABLE: the stop sits 10.4% away but the band is 10%. Price freezes be
-      INOXINDIA: STOP UNREACHABLE: the stop sits 10.2% away but the band is 10%. Price freezes be
+    all picks pass — stops are reachable
 
 [6/10] News sentiment
-  CUPID          Mixed            +0.47 (8 items)
-  SANSERA        Neutral          +0.27 (8 items)
-  ATHERENERG     Neutral          +0.19 (8 items)  <-- EARNINGS in feed, check the date
-  ACUTAAS        Mixed            +0.68 (8 items)  <-- EARNINGS in feed, check the date
-  LAURUSLABS     Bullish          +0.78 (8 items)  <-- EARNINGS in feed, check the date
-  SAILIFE        Bullish          +1.16 (8 items)  <-- EARNINGS in feed, check the date
-  ACMESOLAR      Bullish          +1.17 (8 items)  <-- REGULATORY news
-  MCX            Mixed            +0.43 (8 items)  <-- EARNINGS in feed, check the date
+  skipped
 
 [5b] Crash protection
   realised vol 14.1% vs 12% target -> exposure 85%  [basket proxy (insufficient strategy history)]
   market crash-risk state: normal
 
+[6b] Daily tracker
+  +10 observations, +103 price rows
+  tracking 26 tickers
+  workbook: reports/daily_tracker.xlsx
+
 [6c] Earnings window
-  8 checked: 2 clear, 0 report inside the window, 6 unknown
+  10 checked: 2 clear, 0 report inside the window, 8 unknown
     VERIFY  CUPID: no date retrievable
+    VERIFY  WELCORP: no date retrievable
+    VERIFY  MTARTECH: no date retrievable
     VERIFY  SANSERA: no date retrievable
     VERIFY  ATHERENERG: no date retrievable
     VERIFY  ACUTAAS: no date retrievable
-    VERIFY  SAILIFE: no date retrievable
+    VERIFY  SYRMA: no date retrievable
     VERIFY  ACMESOLAR: no date retrievable
-  · 6 pick(s) have no retrievable date. yfinance coverage of Indian earnings is incomplete — verify on n
+  · 8 pick(s) have no retrievable date. yfinance coverage of Indian earnings is incomplete — verify on n
 
 [7/10] Forward log
-  recorded 8 picks (log now 71 rows)
+  nothing to record
 
 [8/10] Evaluate matured picks
-  evaluated 5 (of 16 open)
+  evaluated 0 (of 15 open)
+  backfilled benchmark on 2 rows, stops on 0 rows
   forward: 36 picks, mean -3.64%, IC None
-  vs backtest IC 0.0311: Need both a forward log and a validation run to compare.
 
 [9/10] Report
-  wrote html: reports/report_20261130.html
+  wrote html: reports/report_20261201.html
 
 [9b] Dashboard
-  daily: reports/dashboard_20261130.html (56,530 chars)
-  cumulative: reports/dashboard_cumulative_20261127.html (594,089 chars)
+  daily: reports/dashboard_20261201.html (67,894 chars)
+  cumulative: reports/dashboard_cumulative_20261201.html (600,924 chars)
 
 [10/10] Notify
-  attaching daily dashboard: dashboard_20261130.html
-  attaching 30-day dashboard: dashboard_cumulative_20261127.html
+  attaching daily dashboard: dashboard_20261201.html
+  attaching 30-day dashboard: dashboard_cumulative_20261201.html
+  attaching workbook: daily_tracker.xlsx (123 KB)
   {'telegram': True}
 
 ------------------------------------------------------------------

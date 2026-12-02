@@ -1,5 +1,5 @@
 ==================================================================
-SwingScope pipeline — 2026-12-01 08:37
+SwingScope pipeline — 2026-12-02 15:13
 ==================================================================
 
 [1/10] Universe
@@ -12,18 +12,18 @@ SwingScope pipeline — 2026-12-01 08:37
   400 of 400 tickers returned usable history
   schema: 400 frames validated, no critical violations
   health: 4/4 checks passed
-  provenance: code 26ff3b018f22e55c · data 993ac39b70749131 · git 30d829e
+  provenance: code 26ff3b018f22e55c · data 99a612b8b66e1cac · git f82e385
 
 [3/10] Regime
-  RISK_ON — Nifty +7.9% vs 200DMA, breadth 70%
+  RISK_ON — Nifty +6.9% vs 200DMA, breadth 65%
   Tiers permitted: large, mid, small
-  breadth strong: 70% above 50DMA · 60% above 200DMA · A/D 1.19 · 34H/0L
+  breadth strong: 65% above 50DMA · 57% above 200DMA · A/D 0.33 · 20H/1L
   macro: vol=normal rate=neutral favourable=True (confidence high)
 
 [4/10] Screener
   model: 12-1 momentum (20y: IC +0.031, Newey-West t = 2.74, 201 windows)
-  ranked 113 stocks by cross-sectional momentum
-  selectivity: 10 of 113 = top 8.8%
+  ranked 117 stocks by cross-sectional momentum
+  selectivity: 10 of 117 = top 8.5%
   small caps excluded — 0.96% round-trip cost (0.26% charges + 0.70% slippage)
 
 [5/10] Bucket
@@ -39,45 +39,46 @@ SwingScope pipeline — 2026-12-01 08:37
   skipped
 
 [5b] Crash protection
-  realised vol 14.1% vs 12% target -> exposure 85%  [basket proxy (insufficient strategy history)]
+  realised vol 14.0% vs 12% target -> exposure 86%  [basket proxy (insufficient strategy history)]
   market crash-risk state: normal
 
 [6b] Daily tracker
-  +10 observations, +103 price rows
-  tracking 26 tickers
+  +10 observations, +38 price rows
+  tracking 27 tickers
   workbook: reports/daily_tracker.xlsx
 
 [6c] Earnings window
-  10 checked: 2 clear, 0 report inside the window, 8 unknown
+  10 checked: 1 clear, 0 report inside the window, 9 unknown
     VERIFY  CUPID: no date retrievable
     VERIFY  WELCORP: no date retrievable
     VERIFY  MTARTECH: no date retrievable
-    VERIFY  SANSERA: no date retrievable
     VERIFY  ATHERENERG: no date retrievable
-    VERIFY  ACUTAAS: no date retrievable
+    VERIFY  SANSERA: no date retrievable
     VERIFY  SYRMA: no date retrievable
+    VERIFY  SAILIFE: no date retrievable
     VERIFY  ACMESOLAR: no date retrievable
-  · 8 pick(s) have no retrievable date. yfinance coverage of Indian earnings is incomplete — verify on n
+    VERIFY  AETHER: no date retrievable
+  · 9 pick(s) have no retrievable date. yfinance coverage of Indian earnings is incomplete — verify on n
 
 [7/10] Forward log
   nothing to record
 
 [8/10] Evaluate matured picks
-  evaluated 0 (of 15 open)
+  evaluated 2 (of 15 open)
   backfilled benchmark on 2 rows, stops on 0 rows
-  forward: 36 picks, mean -3.64%, IC None
+  forward: 38 picks, mean -3.08%, IC None
 
 [9/10] Report
-  wrote html: reports/report_20261201.html
+  wrote html: reports/report_20261202.html
 
 [9b] Dashboard
-  daily: reports/dashboard_20261201.html (67,894 chars)
-  cumulative: reports/dashboard_cumulative_20261201.html (600,924 chars)
+  daily: reports/dashboard_20261202.html (67,901 chars)
+  cumulative: reports/dashboard_cumulative_20261202.html (669,532 chars)
 
 [10/10] Notify
-  attaching daily dashboard: dashboard_20261201.html
-  attaching 30-day dashboard: dashboard_cumulative_20261201.html
-  attaching workbook: daily_tracker.xlsx (123 KB)
+  attaching daily dashboard: dashboard_20261202.html
+  attaching 30-day dashboard: dashboard_cumulative_20261202.html
+  attaching workbook: daily_tracker.xlsx (126 KB)
   {'telegram': True}
 
 ------------------------------------------------------------------

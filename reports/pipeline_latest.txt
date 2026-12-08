@@ -1,87 +1,83 @@
 ==================================================================
-SwingScope pipeline — 2026-12-07 00:30
+SwingScope pipeline — 2026-12-08 06:10
 ==================================================================
 
 [1/10] Universe
-  Nifty 500: 495 constituents (live)
+  Nifty 500: 496 constituents (live)
 
 [2/10] Price data
   fetch period: 2y
-  fetched 494 of 495 candidates
+  fetched 496 of 496 candidates
   universe: 400 tickers — top 400 by 20-day traded value
   400 of 400 tickers returned usable history
   schema: 400 frames validated, no critical violations
   health: 4/4 checks passed
-  provenance: code 26ff3b018f22e55c · data 778e88141397b536 · git 36f60db
+  provenance: code 26ff3b018f22e55c · data 3f9d74eed517cb3f · git 057e6ca
 
 [3/10] Regime
-  RISK_ON — Nifty +7.1% vs 200DMA, breadth 64%
+  RISK_ON — Nifty +8.8% vs 200DMA, breadth 68%
   Tiers permitted: large, mid, small
-  breadth strong: 64% above 50DMA · 55% above 200DMA · A/D 0.64 · 29H/6L
+  breadth strong: 68% above 50DMA · 57% above 200DMA · A/D 2.18 · 36H/0L
   macro: vol=normal rate=neutral favourable=True (confidence high)
 
 [4/10] Screener
   model: 12-1 momentum (20y: IC +0.031, Newey-West t = 2.74, 201 windows)
-  ranked 112 stocks by cross-sectional momentum
-  selectivity: 10 of 112 = top 8.9%
+  ranked 126 stocks by cross-sectional momentum
+  selectivity: 10 of 126 = top 7.9%
   small caps excluded — 0.96% round-trip cost (0.26% charges + 0.70% slippage)
 
 [5/10] Bucket
   sector data for 40 of 40 candidates
   bucket: 10 of 10 target — mix {'large': 7, 'mid': 3}
   · Only 0 of 3 small-cap slots filled — not enough qualifying candidates.
-  · Sector cap reached: Consumer Cyclical, Industrials, Basic Materials, Healthcare (max 2 each).
+  · Sector cap reached: Basic Materials, Consumer Cyclical, Healthcare, Industrials (max 2 each).
 
   exit-liquidity check (F&O list: 224 symbols, NSE live)
     all picks pass — stops are reachable
 
 [6/10] News sentiment
-  CUPID          Bullish          +2.12 (8 items)  <-- EARNINGS in feed, check the date
-  ATHERENERG     Neutral          +0.38 (8 items)  <-- EARNINGS in feed, check the date
-  MTARTECH       Bullish          +1.36 (8 items)  <-- EARNINGS in feed, check the date
-  SANSERA        Mixed            +0.61 (8 items)
-  ACUTAAS        Mixed            +0.27 (8 items)  <-- EARNINGS in feed, check the date
-  LAURUSLABS     Mixed            +0.43 (8 items)
-  TDPOWERSYS     Bullish          +0.91 (8 items)
-  GLAND          Leaning bullish  +0.54 (8 items)  <-- EARNINGS in feed, check the date
-  SYRMA          Bullish          +0.95 (8 items)  <-- EARNINGS in feed, check the date
-  AETHER         Bullish          +0.78 (8 items)
+  skipped
 
 [5b] Crash protection
   realised vol 14.0% vs 12% target -> exposure 86%  [basket proxy (insufficient strategy history)]
   market crash-risk state: normal
 
+[6b] Daily tracker
+  +10 observations, +106 price rows
+  tracking 27 tickers
+  workbook: reports/daily_tracker.xlsx
+
 [6c] Earnings window
   10 checked: 2 clear, 0 report inside the window, 8 unknown
     VERIFY  CUPID: no date retrievable
+    VERIFY  WELCORP: no date retrievable
     VERIFY  ATHERENERG: no date retrievable
-    VERIFY  MTARTECH: no date retrievable
     VERIFY  SANSERA: no date retrievable
-    VERIFY  ACUTAAS: no date retrievable
-    VERIFY  TDPOWERSYS: no date retrievable
+    VERIFY  MTARTECH: no date retrievable
     VERIFY  SYRMA: no date retrievable
     VERIFY  AETHER: no date retrievable
+    VERIFY  APARINDS: no date retrievable
   · 8 pick(s) have no retrievable date. yfinance coverage of Indian earnings is incomplete — verify on n
 
 [7/10] Forward log
-  recorded 10 picks (log now 81 rows)
+  nothing to record
 
 [8/10] Evaluate matured picks
-  evaluated 4 (of 18 open)
+  evaluated 0 (of 16 open)
   backfilled benchmark on 2 rows, stops on 0 rows
   forward: 40 picks, mean -2.17%, IC None
-  vs backtest IC 0.0311: Need both a forward log and a validation run to compare.
 
 [9/10] Report
-  wrote html: reports/report_20261207.html
+  wrote html: reports/report_20261208.html
 
 [9b] Dashboard
-  daily: reports/dashboard_20261207.html (67,910 chars)
-  cumulative: reports/dashboard_cumulative_20261203.html (767,353 chars)
+  daily: reports/dashboard_20261208.html (67,952 chars)
+  cumulative: reports/dashboard_cumulative_20261208.html (754,168 chars)
 
 [10/10] Notify
-  attaching daily dashboard: dashboard_20261207.html
-  attaching 30-day dashboard: dashboard_cumulative_20261203.html
+  attaching daily dashboard: dashboard_20261208.html
+  attaching 30-day dashboard: dashboard_cumulative_20261208.html
+  attaching workbook: daily_tracker.xlsx (135 KB)
   {'telegram': True}
 
 ------------------------------------------------------------------

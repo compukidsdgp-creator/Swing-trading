@@ -297,3 +297,13 @@ obs_date,ticker,rank,tier,score,momentum_pct,regime,ref_close,stop_loss,stop_pct
 2026-12-10,SYRMA,8,large,93,84.05,risk_on,1659.9,1530.43,-7.8,1789.37,1918.84,129.47,Technology,True,model=momentum
 2026-12-10,AETHER,9,mid,92,83.17,risk_on,1927.5,1741.98,-9.62,2113.02,2298.54,185.52,Basic Materials,True,model=momentum
 2026-12-10,MCX,10,large,90,73.88,risk_on,4065.6,3798.9,-6.56,4332.3,4599.0,266.7,Financial Services,True,model=momentum
+2026-12-11,CUPID,1,large,100,380.33,risk_on,464.6,429.66,-7.52,499.54,534.48,34.94,Consumer Defensive,True,model=momentum
+2026-12-11,SANSERA,2,mid,99,177.1,risk_on,5410.8,4945.47,-8.6,5876.13,6341.46,465.33,Consumer Cyclical,True,model=momentum
+2026-12-11,ATHERENERG,3,large,98,173.81,risk_on,2019.1,1888.67,-6.46,2149.53,2279.96,130.43,Consumer Cyclical,True,model=momentum
+2026-12-11,LAURUSLABS,4,large,98,139.3,risk_on,2723.0,2565.61,-5.78,2880.39,3037.78,157.39,Healthcare,True,model=momentum
+2026-12-11,MTARTECH,5,large,97,130.49,risk_on,7120.0,6511.95,-8.54,7728.05,8336.1,608.05,Industrials,True,model=momentum
+2026-12-11,ACUTAAS,6,large,96,125.87,risk_on,4263.8,3993.48,-6.34,4534.12,4804.44,270.32,Basic Materials,True,model=momentum
+2026-12-11,SYRMA,7,large,94,90.55,risk_on,1633.1,1505.39,-7.82,1760.81,1888.52,127.71,Technology,True,model=momentum
+2026-12-11,AETHER,8,mid,93,86.95,risk_on,1927.7,1745.05,-9.48,2110.35,2293.0,182.65,Basic Materials,True,model=momentum
+2026-12-11,GLAND,9,mid,92,86.2,risk_on,3343.0,3099.8,-7.27,3586.2,3829.4,243.2,Healthcare,True,model=momentum
+2026-12-11,MCX,10,large,90,78.86,risk_on,4097.4,3830.25,-6.52,4364.55,4631.7,267.15,Financial Services,True,model=momentum

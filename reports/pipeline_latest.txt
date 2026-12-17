@@ -1,5 +1,5 @@
 ==================================================================
-SwingScope pipeline — 2026-12-16 08:45
+SwingScope pipeline — 2026-12-17 00:26
 ==================================================================
 
 [1/10] Universe
@@ -12,25 +12,25 @@ SwingScope pipeline — 2026-12-16 08:45
   400 of 400 tickers returned usable history
   schema: 400 frames validated, no critical violations
   health: 4/4 checks passed
-  provenance: code 26ff3b018f22e55c · data 8bf1dfcaa1749ef7 · git 796a948
+  provenance: code 26ff3b018f22e55c · data 384f306fb93d50d2 · git 9a691ac
 
 [3/10] Regime
-  RISK_ON — Nifty +6.9% vs 200DMA, breadth 62%
+  RISK_ON — Nifty +7.9% vs 200DMA, breadth 65%
   Tiers permitted: large, mid, small
-  breadth strong: 62% above 50DMA · 56% above 200DMA · A/D 0.37 · 19H/9L
+  breadth strong: 65% above 50DMA · 57% above 200DMA · A/D 0.86 · 26H/9L
   macro: vol=normal rate=neutral favourable=True (confidence high)
 
 [4/10] Screener
   model: 12-1 momentum (20y: IC +0.031, Newey-West t = 2.74, 201 windows)
-  ranked 125 stocks by cross-sectional momentum
-  selectivity: 10 of 125 = top 8.0%
+  ranked 127 stocks by cross-sectional momentum
+  selectivity: 10 of 127 = top 7.9%
   small caps excluded — 0.96% round-trip cost (0.26% charges + 0.70% slippage)
 
 [5/10] Bucket
   sector data for 40 of 40 candidates
-  bucket: 10 of 10 target — mix {'large': 7, 'mid': 3}
+  bucket: 10 of 10 target — mix {'large': 6, 'mid': 4}
   · Only 0 of 3 small-cap slots filled — not enough qualifying candidates.
-  · Sector cap reached: Consumer Cyclical, Basic Materials, Healthcare (max 2 each).
+  · Sector cap reached: Consumer Defensive, Consumer Cyclical, Basic Materials, Healthcare (max 2 each).
 
   exit-liquidity check (F&O list: 224 symbols, NSE live)
     all picks pass — stops are reachable
@@ -39,24 +39,24 @@ SwingScope pipeline — 2026-12-16 08:45
   skipped
 
 [5b] Crash protection
-  realised vol 13.0% vs 12% target -> exposure 93%  [basket proxy (insufficient strategy history)]
+  realised vol 13.0% vs 12% target -> exposure 92%  [basket proxy (insufficient strategy history)]
   market crash-risk state: normal
 
 [6b] Daily tracker
-  +10 observations, +27 price rows
+  +10 observations, +0 price rows
   tracking 27 tickers
   workbook: reports/daily_tracker.xlsx
 
 [6c] Earnings window
   10 checked: 2 clear, 0 report inside the window, 8 unknown
     VERIFY  CUPID: no date retrievable
-    VERIFY  SANSERA: no date retrievable
-    VERIFY  MTARTECH: no date retrievable
     VERIFY  ATHERENERG: no date retrievable
+    VERIFY  MTARTECH: no date retrievable
+    VERIFY  SANSERA: no date retrievable
     VERIFY  ACUTAAS: no date retrievable
-    VERIFY  SAILIFE: no date retrievable
     VERIFY  AETHER: no date retrievable
     VERIFY  SYRMA: no date retrievable
+    VERIFY  HONASA: no date retrievable
   · 8 pick(s) have no retrievable date. yfinance coverage of Indian earnings is incomplete — verify on n
 
 [7/10] Forward log
@@ -67,16 +67,16 @@ SwingScope pipeline — 2026-12-16 08:45
   forward: 43 picks, mean -0.81%, IC None
 
 [9/10] Report
-  wrote html: reports/report_20261216.html
+  wrote html: reports/report_20261217.html
 
 [9b] Dashboard
-  daily: reports/dashboard_20261216.html (67,929 chars)
-  cumulative: reports/dashboard_cumulative_20261216.html (1,028,024 chars)
+  daily: reports/dashboard_20261217.html (67,906 chars)
+  cumulative: reports/dashboard_cumulative_20261217.html (1,087,016 chars)
 
 [10/10] Notify
-  attaching daily dashboard: dashboard_20261216.html
-  attaching 30-day dashboard: dashboard_cumulative_20261216.html
-  attaching workbook: daily_tracker.xlsx (153 KB)
+  attaching daily dashboard: dashboard_20261217.html
+  attaching 30-day dashboard: dashboard_cumulative_20261217.html
+  attaching workbook: daily_tracker.xlsx (154 KB)
   {'telegram': True}
 
 ------------------------------------------------------------------

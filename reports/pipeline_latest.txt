@@ -1,5 +1,5 @@
 ==================================================================
-SwingScope pipeline — 2026-12-22 23:25
+SwingScope pipeline — 2026-12-23 23:21
 ==================================================================
 
 [1/10] Universe
@@ -7,28 +7,29 @@ SwingScope pipeline — 2026-12-22 23:25
 
 [2/10] Price data
   fetch period: 2y
-  fetched 495 of 496 candidates
+  fetched 496 of 496 candidates
   universe: 400 tickers — top 400 by 20-day traded value
   400 of 400 tickers returned usable history
   schema: 400 frames validated, no critical violations
   health: 4/4 checks passed
-  provenance: code 26ff3b018f22e55c · data 415bee2bfd97030d · git 130bb6c
+  provenance: code 26ff3b018f22e55c · data 3d451455b14fd7b3 · git f4376ad
 
 [3/10] Regime
-  RISK_ON — Nifty +6.5% vs 200DMA, breadth 57%
+  RISK_ON — Nifty +6.5% vs 200DMA, breadth 52%
   Tiers permitted: large, mid, small
-  breadth healthy: 57% above 50DMA · 55% above 200DMA · A/D 0.35 · 19H/18L
+  breadth healthy: 52% above 50DMA · 51% above 200DMA · A/D 0.34 · 10H/37L
+    ! New lows exceed new highs by 6.8% of the universe. Leadership is narrowing.
   macro: vol=normal rate=neutral favourable=True (confidence high)
 
 [4/10] Screener
   model: 12-1 momentum (20y: IC +0.031, Newey-West t = 2.74, 201 windows)
-  ranked 122 stocks by cross-sectional momentum
-  selectivity: 10 of 122 = top 8.2%
+  ranked 117 stocks by cross-sectional momentum
+  selectivity: 10 of 117 = top 8.5%
   small caps excluded — 0.96% round-trip cost (0.26% charges + 0.70% slippage)
 
 [5/10] Bucket
   sector data for 40 of 40 candidates
-  bucket: 10 of 10 target — mix {'large': 7, 'mid': 3}
+  bucket: 10 of 10 target — mix {'large': 6, 'mid': 4}
   · Only 0 of 3 small-cap slots filled — not enough qualifying candidates.
   · Sector cap reached: Consumer Defensive, Consumer Cyclical, Basic Materials, Healthcare (max 2 each).
 
@@ -39,26 +40,25 @@ SwingScope pipeline — 2026-12-22 23:25
   skipped
 
 [5b] Crash protection
-  realised vol 13.1% vs 12% target -> exposure 92%  [basket proxy (insufficient strategy history)]
+  realised vol 13.1% vs 12% target -> exposure 91%  [basket proxy (insufficient strategy history)]
   market crash-risk state: normal
 
 [6b] Daily tracker
-  +0 observations, +27 price rows
+  +10 observations, +27 price rows
   tracking 27 tickers
   workbook: reports/daily_tracker.xlsx
 
 [6c] Earnings window
-  10 checked: 1 clear, 0 report inside the window, 9 unknown
+  10 checked: 2 clear, 0 report inside the window, 8 unknown
     VERIFY  CUPID: no date retrievable
     VERIFY  ATHERENERG: no date retrievable
-    VERIFY  WELCORP: no date retrievable
     VERIFY  SANSERA: no date retrievable
+    VERIFY  ACUTAAS: no date retrievable
     VERIFY  MTARTECH: no date retrievable
     VERIFY  HONASA: no date retrievable
     VERIFY  SYRMA: no date retrievable
-    VERIFY  SAILIFE: no date retrievable
     VERIFY  AETHER: no date retrievable
-  · 9 pick(s) have no retrievable date. yfinance coverage of Indian earnings is incomplete — verify on n
+  · 8 pick(s) have no retrievable date. yfinance coverage of Indian earnings is incomplete — verify on n
 
 [7/10] Forward log
   nothing to record
@@ -68,16 +68,16 @@ SwingScope pipeline — 2026-12-22 23:25
   forward: 48 picks, mean +0.80%, IC 0.7
 
 [9/10] Report
-  wrote html: reports/report_20261222.html
+  wrote html: reports/report_20261223.html
 
 [9b] Dashboard
-  daily: reports/dashboard_20261222.html (67,915 chars)
-  cumulative: reports/dashboard_cumulative_20261222.html (943,757 chars)
+  daily: reports/dashboard_20261223.html (67,907 chars)
+  cumulative: reports/dashboard_cumulative_20261223.html (1,014,895 chars)
 
 [10/10] Notify
-  attaching daily dashboard: dashboard_20261222.html
-  attaching 30-day dashboard: dashboard_cumulative_20261222.html
-  attaching workbook: daily_tracker.xlsx (160 KB)
+  attaching daily dashboard: dashboard_20261223.html
+  attaching 30-day dashboard: dashboard_cumulative_20261223.html
+  attaching workbook: daily_tracker.xlsx (163 KB)
   {'telegram': True}
 
 ------------------------------------------------------------------

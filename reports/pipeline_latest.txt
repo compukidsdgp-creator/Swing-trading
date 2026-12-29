@@ -1,86 +1,83 @@
 ==================================================================
-SwingScope pipeline — 2026-12-27 22:34
+SwingScope pipeline — 2026-12-29 02:01
 ==================================================================
 
 [1/10] Universe
-  Nifty 500: 132 constituents (CACHED FALLBACK)
-  ! NSE fetch failed (RuntimeError). Using bundled list — may be stale.
+  Nifty 500: 496 constituents (live)
 
 [2/10] Price data
   fetch period: 2y
-  fetched 126 of 132 candidates
-  universe: 126 tickers — no truncation needed
-  126 of 126 tickers returned usable history
-  schema: 126 frames validated, no critical violations
+  fetched 496 of 496 candidates
+  universe: 400 tickers — top 400 by 20-day traded value
+  400 of 400 tickers returned usable history
+  schema: 400 frames validated, no critical violations
+  ! [freshness] Data is 3 business days old (newest 2026-12-24). Within tolerance but worth noting — check for an NSE holiday.
   health: 4/4 checks passed
-  provenance: code 26ff3b018f22e55c · data 23966d98e736f02d · git 808ad45
+  provenance: code 26ff3b018f22e55c · data 18c1cb9934f7f0f0 · git 0599eaf
 
 [3/10] Regime
   RISK_ON — Nifty +5.3% vs 200DMA, breadth 48%
   Tiers permitted: large, mid, small
-  breadth healthy: 48% above 50DMA · 48% above 200DMA · A/D 0.24 · 1H/3L
+  breadth healthy: 48% above 50DMA · 49% above 200DMA · A/D 0.30 · 13H/13L
   macro: vol=normal rate=neutral favourable=True (confidence high)
 
 [4/10] Screener
   model: 12-1 momentum (20y: IC +0.031, Newey-West t = 2.74, 201 windows)
-  ranked 34 stocks by cross-sectional momentum
-  selectivity: 10 of 34 = top 29.4%
-    ! Taking the top 29% — the validated configuration was the top 5%. Filters have cut the universe before selection, so this is closer to the quintile config (0.56% spread) than the concentrated one (1.63%).
-    Fix: raise --max-tickers, or relax --min-score / the momentum floor so more names reach the ranking stage.
+  ranked 106 stocks by cross-sectional momentum
+  selectivity: 10 of 106 = top 9.4%
   small caps excluded — 0.96% round-trip cost (0.26% charges + 0.70% slippage)
 
 [5/10] Bucket
-  sector data for 34 of 34 candidates
-  bucket: 7 of 10 target — mix {'large': 7}
-  · Only 0 of 3 mid-cap slots filled — not enough qualifying candidates.
+  sector data for 40 of 40 candidates
+  bucket: 10 of 10 target — mix {'large': 6, 'mid': 4}
   · Only 0 of 3 small-cap slots filled — not enough qualifying candidates.
-  · Bucket has 7 of 10 requested. Padding with lower-scoring names would defeat the purpose of ranking.
-  · Sector cap reached: Healthcare, Financial Services (max 2 each).
+  · Sector cap reached: Consumer Defensive, Consumer Cyclical, Healthcare, Basic Materials (max 2 each).
 
-  exit-liquidity check (F&O list: 216 symbols, bundled snapshot (2026-07-28))
-    ! F&O list is not live — verify against nseindia.com if it looks stale
+  exit-liquidity check (F&O list: 224 symbols, NSE live)
     all picks pass — stops are reachable
 
 [6/10] News sentiment
-  LAURUSLABS     No data          +0.00 (0 items)
-  MCX            No data          +0.00 (0 items)
-  NAVINFLUOR     No data          +0.00 (0 items)
-  AUROPHARMA     No data          +0.00 (0 items)
-  MOTILALOFS     No data          +0.00 (0 items)
-  ABB            No data          +0.00 (0 items)
-  ETERNAL        No data          +0.00 (0 items)
+  skipped
 
 [5b] Crash protection
-  realised vol 11.9% vs 12% target -> exposure 101%  [basket proxy (insufficient strategy history)]
+  realised vol 13.2% vs 12% target -> exposure 91%  [basket proxy (insufficient strategy history)]
   market crash-risk state: normal
 
+[6b] Daily tracker
+  +10 observations, +27 price rows
+  tracking 27 tickers
+  workbook: reports/daily_tracker.xlsx
+
 [6c] Earnings window
-  7 checked: 3 clear, 3 report inside the window, 1 unknown
-    EXCLUDE LAURUSLABS: reports 2027-01-22 (26.0 days)
-    EXCLUDE MCX: reports 2027-01-21 (25.0 days)
-    EXCLUDE ETERNAL: reports 2027-01-21 (25.0 days)
-    VERIFY  MOTILALOFS: no date retrievable
-  · 3 pick(s) report inside the 30-day window. Holding through results converts a momentum trade into an
-  · 1 pick(s) have no retrievable date. yfinance coverage of Indian earnings is incomplete — verify on n
+  10 checked: 2 clear, 0 report inside the window, 8 unknown
+    VERIFY  CUPID: no date retrievable
+    VERIFY  ATHERENERG: no date retrievable
+    VERIFY  SANSERA: no date retrievable
+    VERIFY  MTARTECH: no date retrievable
+    VERIFY  ACUTAAS: no date retrievable
+    VERIFY  HONASA: no date retrievable
+    VERIFY  SYRMA: no date retrievable
+    VERIFY  AETHER: no date retrievable
+  · 8 pick(s) have no retrievable date. yfinance coverage of Indian earnings is incomplete — verify on n
 
 [7/10] Forward log
-  recorded 4 picks (log now 103 rows)
+  nothing to record
 
 [8/10] Evaluate matured picks
-  evaluated 5 (of 25 open)
-  forward: 48 picks, mean +0.80%, IC 0.7
-  vs backtest IC 0.0311: Forward IC is 2251% of backtest IC. Holding up well. Note that few snapshots still means wide error bars — keep logging.
+  evaluated 8 (of 24 open)
+  forward: 56 picks, mean +1.65%, IC 0.5762
 
 [9/10] Report
-  wrote html: reports/report_20261227.html
+  wrote html: reports/report_20261229.html
 
 [9b] Dashboard
-  daily: reports/dashboard_20261227.html (33,865 chars)
-  cumulative: reports/dashboard_cumulative_20261224.html (1,058,705 chars)
+  daily: reports/dashboard_20261229.html (67,912 chars)
+  cumulative: reports/dashboard_cumulative_20261229.html (950,934 chars)
 
 [10/10] Notify
-  attaching daily dashboard: dashboard_20261227.html
-  attaching 30-day dashboard: dashboard_cumulative_20261224.html
+  attaching daily dashboard: dashboard_20261229.html
+  attaching 30-day dashboard: dashboard_cumulative_20261229.html
+  attaching workbook: daily_tracker.xlsx (170 KB)
   {'telegram': True}
 
 ------------------------------------------------------------------
